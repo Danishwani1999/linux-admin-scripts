@@ -1,4 +1,4 @@
-OURCE="$HOME/Documents"
+SOURCE="$HOME/Documents"
 DESTINATION="$HOME/Backup"
 
 mkdir -p "$DESTINATION"
