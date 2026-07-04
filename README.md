@@ -24,7 +24,7 @@ Creates a new Linux user.
 Checks whether a Linux service is running.
 
 ### 6. log_cleanup.sh
-Deletes `.log` files from a specified directory.
+Deletes .log files from a specified directory.
 
 ## Prerequisites
 
@@ -49,4 +49,4 @@ Run the script:
 
 **Danish Ahmad**
 
-Learning DevOps through hands-on projects.:
+Learning DevOps through hands-on projects.
